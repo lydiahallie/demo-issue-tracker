@@ -2,5 +2,7 @@
   "name": "issue-ops",
   "version": "0.1.0",
   "description": "Team workflow plugin for the Issue Tracker.",
-  "author": "Issue Tracker Team"
+  "author": "Issue Tracker Team",
+  "hooks": "hooks/hooks.json",
+  "skills": "skills"
 }
